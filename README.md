@@ -4,13 +4,12 @@
 
 ### A Diagnostic Benchmark for Multimodal Time Series Forecasting
 
-![Pairs](https://img.shields.io/badge/pairs-1%2C762-4C78A8)
-![Windows](https://img.shields.io/badge/windows-1%2C396-4C78A8)
-![Domains](https://img.shields.io/badge/domains-3-4C78A8)
+[![arXiv](https://img.shields.io/badge/arXiv-2611.17680-B31B1B?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2611.17680)
+![Venue](https://img.shields.io/badge/IEEE%20AIoT%202026-Workshop-00629B?logo=ieee&logoColor=white)
 ![Python](https://img.shields.io/badge/python-3.11-3776AB?logo=python&logoColor=white)
 ![GPU](https://img.shields.io/badge/GPU-2%20Tesla%20T4-76B900?logo=nvidia&logoColor=white)
 
-[Dataset](#dataset) · [Run](#run)
+[Paper](https://arxiv.org/abs/2611.17680) · [Dataset](#dataset) · [Run](#run) · [Citation](#citation)
 
 </div>
 
@@ -54,3 +53,16 @@ python3.11 -m venv .venv
 ```
 
 Tables are written to `results/benchmark_results.md` and `results/benchmark_results.tex`. Rerun the same command to resume after an interruption.
+
+## Citation
+
+If you find ACU-Bench useful, please cite our paper:
+
+```bibtex
+@article{wang2026aligned,
+  title   = {Aligned, Conflicting, or Unspecified? A Diagnostic Benchmark for Multimodal Time Series Forecasting},
+  author  = {Wang, Xintong and Nan, Haihan and Li, Ruidong},
+  journal = {arXiv preprint arXiv:2611.17680},
+  year    = {2026}
+}
+```
