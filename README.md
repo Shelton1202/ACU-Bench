@@ -5,17 +5,26 @@
 ### A Diagnostic Benchmark for Multimodal Time Series Forecasting
 
 [![arXiv](https://img.shields.io/badge/arXiv-2611.17680-B31B1B?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2611.17680)
+[![Hugging Face Dataset](https://img.shields.io/badge/%F0%9F%A4%97%20Dataset-ACU--Bench-FFD21E)](https://huggingface.co/datasets/WANG12022/ACU-Bench)
 ![Venue](https://img.shields.io/badge/IEEE%20AIoT%202026-Workshop-00629B?logo=ieee&logoColor=white)
 ![Python](https://img.shields.io/badge/python-3.11-3776AB?logo=python&logoColor=white)
 ![GPU](https://img.shields.io/badge/GPU-2%20Tesla%20T4-76B900?logo=nvidia&logoColor=white)
 
-[Paper](https://arxiv.org/abs/2611.17680) · [Dataset](#dataset) · [Run](#run) · [Citation](#citation)
+[Paper](https://arxiv.org/abs/2611.17680) · [HF Paper Page](https://huggingface.co/papers/2611.17680) · [Dataset](#dataset) · [🤗 HF Dataset](https://huggingface.co/datasets/WANG12022/ACU-Bench) · [Run](#run) · [Citation](#citation)
 
 </div>
 
 ## Dataset
 
 `dataset.jsonl` holds **1,762 text–window pairs** over **1,396 numerical windows**. Each pair has 96 historical observations, one text, and 12 future observations.
+
+The dataset is also on the Hugging Face Hub at [WANG12022/ACU-Bench](https://huggingface.co/datasets/WANG12022/ACU-Bench):
+
+```python
+from datasets import load_dataset
+
+ds = load_dataset("WANG12022/ACU-Bench", split="test")
+```
 
 <p align="center">
   <img src="figures/exp.png" width="100%" alt="Text–window examples from Weather, Finance, and Wikipedia">
